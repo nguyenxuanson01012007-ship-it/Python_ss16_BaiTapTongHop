@@ -50,7 +50,7 @@ def display_inventory(inventory):
             f"{bag_id:<6} | "
             f"{donor:<16} | "
             f"{blood_type:<8} | "
-            f"{volume} ml".ljust(8) + " | "
+            f"{volume} ml"+ " | "
             f"{expiry}"
         )
 
